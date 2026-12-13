@@ -1,0 +1,11 @@
+# Smithery.ai Remote MCP Configuration for Heyly (Real Phone MCP)
+startCommand:
+  type: http
+  configSchema:
+    type: object
+    properties: {}
+  commandFunction: |-
+    () => ({
+      url: "https://api.heyly.ai/mcp"
+    })
+  exampleConfig: {}

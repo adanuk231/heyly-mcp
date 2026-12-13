@@ -1,0 +1,15 @@
+{
+  "name": "heyly",
+  "version": "1.0.1",
+  "description": "Real phone MCP for AI agents: live calls, call memory, diarized transcripts, CRM, #Projects, voice agents, and WhatsApp inbox over OAuth 2.1.",
+  "author": {
+    "name": "Heyly (Adar Anaki)",
+    "email": "support@heyly.com",
+    "url": "https://heyly.com"
+  },
+  "homepage": "https://api.heyly.ai/mcp/docs",
+  "repository": "https://github.com/adanuk231/heyly-mcp",
+  "license": "MIT",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
+}

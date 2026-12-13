@@ -1,0 +1,31 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "heyly",
+  "displayName": "Heyly (Real Phone MCP)",
+  "version": "1.0.1",
+  "description": "Real phone MCP for AI agents: live calls, call memory, diarized transcripts, caller dossiers, daily Brief, contacts, #Projects, voice agents, and WhatsApp inbox.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Give me my Heyly daily brief and highlight urgent follow-ups from today's calls",
+    "Look up the caller dossier and recent transcript for my last call, and draft a WhatsApp follow-up",
+    "Follow my active call live and send me silent prompter tips"
+  ],
+  "author": {
+    "name": "Heyly",
+    "email": "support@heyly.com",
+    "url": "https://heyly.com"
+  },
+  "homepage": "https://api.heyly.ai/mcp/docs",
+  "repository": "https://github.com/adanuk231/heyly-mcp",
+  "license": "MIT",
+  "keywords": [
+    "heyly",
+    "phone",
+    "calls",
+    "crm",
+    "transcripts",
+    "whatsapp",
+    "voice-agent",
+    "mcp"
+  ]
+}

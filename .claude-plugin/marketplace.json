@@ -1,0 +1,14 @@
+{
+  "name": "heyly",
+  "owner": {
+    "name": "Heyly (Adar Anaki)",
+    "email": "support@heyly.com"
+  },
+  "plugins": [
+    {
+      "name": "heyly",
+      "source": "./",
+      "description": "Real phone MCP for AI agents: live calls, call memory, transcripts, CRM, #Projects, voice agents, and WhatsApp."
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "heyly": {
+      "serverUrl": "https://api.heyly.ai/mcp"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.heyly.api/heyly",
+  "title": "Heyly (Real Phone MCP)",
+  "description": "Real phone MCP for AI agents: live calls, call memory, transcripts, CRM & WhatsApp.",
+  "version": "1.0.1",
+  "websiteUrl": "https://api.heyly.ai/mcp/docs",
+  "icons": [
+    {
+      "src": "https://heyly.ai/brand/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/adanuk231/heyly-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.heyly.ai/mcp"
+    }
+  ]
+}
